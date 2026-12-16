@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Style B Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>STYLE B SALON</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="booking.html">Booking</a>
+            <a href="appointments.html">Management</a>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h2>Our Services</h2>
+        <p>Discover the perfect service for your hair.</p>
+    </section>
+
+    <section class="services">
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>Haircut</h3>
+                <p>Professional cutting and styling.</p>
+                <p class="price">RM 35</p>
+            </div>
+
+            <div class="card">
+                <h3>Hair Colour</h3>
+                <p>Refresh your look with a new hair colour.</p>
+                <p class="price">RM 120</p>
+            </div>
+
+            <div class="card">
+                <h3>Hair Treatment</h3>
+                <p>Improve hair condition and smoothness.</p>
+                <p class="price">RM 80</p>
+            </div>
+
+            <div class="card">
+                <h3>Hair Perm</h3>
+                <p>Create curls and add volume to your hair.</p>
+                <p class="price">RM 150</p>
+            </div>
+
+            <div class="card">
+                <h3>Hair Wash</h3>
+                <p>Hair washing and blow drying.</p>
+                <p class="price">RM 25</p>
+            </div>
+
+            <div class="card">
+                <h3>Hair Straightening</h3>
+                <p>Achieve a smooth and straight hairstyle.</p>
+                <p class="price">RM 180</p>
+            </div>
+
+        </div>
+
+        <p class="note">
+            All prices are for demonstration purposes only.
+        </p>
+
+    </section>
+
+    <section class="calculator-section">
+
+        <h2>Service Price Calculator</h2>
+        <p>Select your preferred services.</p>
+
+        <div class="calculator">
+
+            <label>
+                <input type="checkbox" class="service-option"
+                       value="35" onchange="calculateTotal()">
+                Haircut - RM 35
+            </label>
+
+            <label>
+                <input type="checkbox" class="service-option"
+                       value="120" onchange="calculateTotal()">
+                Hair Colour - RM 120
+            </label>
+
+            <label>
+                <input type="checkbox" class="service-option"
+                       value="80" onchange="calculateTotal()">
+                Hair Treatment - RM 80
+            </label>
+
+            <label>
+                <input type="checkbox" class="service-option"
+                       value="150" onchange="calculateTotal()">
+                Hair Perm - RM 150
+            </label>
+
+            <label>
+                <input type="checkbox" class="service-option"
+                       value="25" onchange="calculateTotal()">
+                Hair Wash - RM 25
+            </label>
+
+            <label>
+                <input type="checkbox" class="service-option"
+                       value="180" onchange="calculateTotal()">
+                Hair Straightening - RM 180
+            </label>
+
+            <hr>
+
+            <h3 id="total-price">Total: RM 0.00</h3>
+
+            <button onclick="resetCalculator()">Reset</button>
+
+            <button onclick="bookNow()">Book Appointment</button>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>STYLE B HAIR SALON</h3>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

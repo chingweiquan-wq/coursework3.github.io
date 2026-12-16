@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Style B Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+   <h1>STYLE B SALON</h1>
+   <nav id="navigation"></nav>
+</header>
+
+    <section class="page-title">
+        <h2>Shopping Cart</h2>
+        <p>Review your selected products.</p>
+    </section>
+
+    <section>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="cart-list"></tbody>
+
+            </table>
+
+        </div>
+
+        <div class="calculator">
+
+            <h2>Order Summary</h2>
+
+            <p id="cart-count">Items: 0</p>
+
+            <h3 id="cart-total">Total: RM 0.00</h3>
+
+            <button onclick="goCheckout()">
+                Proceed to Checkout
+            </button>
+
+            <button onclick="clearCart()">
+                Clear Cart
+            </button>
+
+            <a href="products.html" class="secondary-button">
+                Continue Shopping
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>STYLE B HAIR SALON</h3>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

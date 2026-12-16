@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Style B Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>STYLE B SALON</h1>
+        <nav id="navigation"></nav>
+    </header>
+
+    <section class="page-title">
+        <h2>Checkout</h2>
+    </section>
+
+    <section>
+
+        <div class="calculator">
+
+            <h2>Order Summary</h2>
+
+            <div id="checkout-items"></div>
+
+            <hr>
+
+            <h3 id="checkout-total">Total: RM 0.00</h3>
+
+        </div>
+
+        <form id="checkout-form">
+
+            <h2>Delivery Information</h2>
+
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" required>
+
+            <label for="customer-email">Email Address</label>
+            <input type="email" id="customer-email" required>
+
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone"
+                   pattern="[0-9]{10,12}" required>
+
+            <label for="address">Delivery Address</label>
+            <textarea id="address" rows="4" required></textarea>
+
+            <label for="payment">Payment Method</label>
+
+            <select id="payment" required>
+                <option value="">Select Payment Method</option>
+                <option>Cash on Delivery</option>
+                <option>Online Banking (Demo)</option>
+                <option>E-Wallet (Demo)</option>
+            </select>
+
+            <button type="submit">Place Order</button>
+
+            <p id="checkout-message" role="status"></p>
+
+        </form>
+
+        <a href="cart.html" class="secondary-button">
+            Back to Cart
+        </a>
+
+        <p class="note">
+            This is a demonstration. No real payment will be processed.
+        </p>
+
+    </section>
+
+    <footer>
+        <h3>STYLE B HAIR SALON</h3>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

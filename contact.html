@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Style B Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>STYLE B SALON</h1>
+        <nav id="navigation"></nav>
+    </header>
+
+    <section class="page-title">
+        <h2>Contact Us</h2>
+        <p>Have a question? We would love to hear from you.</p>
+    </section>
+
+    <section>
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>Our Location</h3>
+                <p>
+                    17A, Jalan Sutera Tanjung 8/2,
+                    Taman Sutera Utama, Skudai, Johor.
+                </p>
+
+                <a href="https://www.google.com/maps/search/Style+B+Hair+Salon+Skudai"
+                   target="_blank" rel="noopener">
+                    Get Directions
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Instagram</h3>
+                <p>Explore our latest hairstyles and updates.</p>
+
+                <a href="https://www.instagram.com/style_b_salon/"
+                   target="_blank" rel="noopener">
+                    Visit Instagram
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Official Website</h3>
+                <p>Find out more about Style B Hair Salon.</p>
+
+                <a href="https://stylebsalon.com/"
+                   target="_blank" rel="noopener">
+                    Visit Website
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Send Us a Message</h2>
+
+        <form id="contact-form">
+
+            <label for="contact-name">Full Name</label>
+            <input type="text" id="contact-name" required>
+
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" required>
+
+            <label for="subject">Subject</label>
+
+            <select id="subject" required>
+                <option value="">Select Subject</option>
+                <option>Appointment Enquiry</option>
+                <option>Product Enquiry</option>
+                <option>Feedback</option>
+                <option>Other</option>
+            </select>
+
+            <label for="contact-message">Message</label>
+
+            <textarea id="contact-message"
+                      rows="5" minlength="10" required></textarea>
+
+            <button type="submit">Submit Message</button>
+
+            <p id="contact-result" role="status"></p>
+
+        </form>
+
+        <p class="note">
+            Messages are saved locally for demonstration purposes.
+        </p>
+
+    </section>
+
+    <footer>
+        <h3>STYLE B HAIR SALON</h3>
+        <p>&copy; 2026 Style B Salon</p>
+        <p>Student project for educational purposes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

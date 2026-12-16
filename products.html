@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Style B Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>STYLE B SALON</h1>
+        <nav id="navigation"></nav>
+    </header>
+
+    <section class="page-title">
+        <h2>Hair Care Shop</h2>
+        <p>Discover products for your everyday hair care.</p>
+    </section>
+
+    <section>
+
+        <input type="search" id="product-search"
+               placeholder="Search products..."
+               aria-label="Search products"
+               oninput="displayProducts()">
+
+        <select id="product-filter"
+                aria-label="Product category"
+                onchange="displayProducts()">
+            <option value="All">All Products</option>
+            <option value="Hair Care">Hair Care</option>
+            <option value="Equipment">Equipment</option>
+        </select>
+
+        <div class="photo-grid" id="product-list">
+
+            <div class="product-card" data-category="Equipment">
+
+                <img src="images (11).jpg" alt="Hair Dryer">
+                <h3>Hair Dryer</h3>
+                <p>Quick drying and everyday styling.</p>
+                <p class="price">RM 129.00</p>
+
+                <button onclick="addToCart(1)">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card" data-category="Hair Care">
+
+                <img src="images (10).jpg" alt="Hair Shampoo">
+                <h3>Hair Shampoo</h3>
+                <p>Gentle cleansing for everyday use.</p>
+                <p class="price">RM 39.00</p>
+
+                <button onclick="addToCart(2)">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card" data-category="Hair Care">
+
+                <img src="images (12).jpg" alt="Hair Conditioner">
+                <h3>Hair Conditioner</h3>
+                <p>Keeps your hair soft and smooth.</p>
+                <p class="price">RM 35.00</p>
+
+                <button onclick="addToCart(3)">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card" data-category="Hair Care">
+
+                <img src="images (13).jpg" alt="Hair Serum">
+                <h3>Hair Serum</h3>
+                <p>Helps reduce frizz and improve shine.</p>
+                <p class="price">RM 49.00</p>
+
+                <button onclick="addToCart(4)">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card" data-category="Equipment">
+
+                <img src="images (14).jpg" alt="Hair Straightener">
+                <h3>Hair Straightener</h3>
+                <p>Create smooth and straight hairstyles.</p>
+                <p class="price">RM 159.00</p>
+
+                <button onclick="addToCart(5)">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card" data-category="Hair Care">
+
+                <img src="images (15).jpg" alt="Hair Treatment Mask">
+                <h3>Hair Treatment Mask</h3>
+                <p>Deep conditioning for dry hair.</p>
+                <p class="price">RM 59.00</p>
+
+                <button onclick="addToCart(6)">Add to Cart</button>
+
+            </div>
+
+        </div>
+
+        <p id="shop-message" role="status"></p>
+
+        <a href="cart.html" class="secondary-button">
+            View Shopping Cart
+        </a>
+
+        <p class="note">
+            Products and prices are for demonstration only.
+        </p>
+
+    </section>
+
+    <footer>
+        <h3>STYLE B HAIR SALON</h3>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
